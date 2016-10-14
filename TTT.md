@@ -1,3 +1,3 @@
 hello
 
-[Home]()
+[Home](Home)

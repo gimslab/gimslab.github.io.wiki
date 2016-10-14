@@ -2,6 +2,6 @@ Welcome to the gimslab.github.io wiki!
 
 Welcome again
 
-[Test]
+[Test](TTT)
 
 [test](test)
